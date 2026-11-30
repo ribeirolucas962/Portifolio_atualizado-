@@ -709,3 +709,62 @@ function initTimelineToggle() {
         }
     });
 }
+
+// ===== Galeria dos projetos: miniatura abre a imagem ampliada =====
+{
+    const caixa = document.createElement('div');
+    caixa.className = 'lightbox';
+    caixa.setAttribute('role', 'dialog');
+    caixa.setAttribute('aria-modal', 'true');
+    caixa.innerHTML = `
+        <button type="button" class="lightbox-fechar" aria-label="Fechar">✕</button>
+        <button type="button" class="lightbox-anterior" aria-label="Imagem anterior">‹</button>
+        <img alt="">
+        <p></p>
+        <button type="button" class="lightbox-proxima" aria-label="Próxima imagem">›</button>`;
+    document.body.appendChild(caixa);
+
+    const img = caixa.querySelector('img');
+    const legenda = caixa.querySelector('p');
+    let lista = [];
+    let atual = 0;
+    let origem = null;
+
+    const mostrar = i => {
+        atual = (i + lista.length) % lista.length;
+        img.src = lista[atual].dataset.src;
+        img.alt = legenda.textContent = lista[atual].dataset.legenda;
+        const varias = lista.length > 1;
+        caixa.querySelector('.lightbox-anterior').hidden = !varias;
+        caixa.querySelector('.lightbox-proxima').hidden = !varias;
+    };
+
+    const fechar = () => {
+        caixa.classList.remove('aberto');
+        document.body.style.overflow = '';
+        if (origem) origem.focus();
+    };
+
+    document.querySelectorAll('.project-galeria button').forEach(botao => {
+        botao.addEventListener('click', e => {
+            e.stopPropagation(); // não dispara o link do card
+            lista = [...botao.parentElement.querySelectorAll('button')];
+            origem = botao;
+            mostrar(lista.indexOf(botao));
+            caixa.classList.add('aberto');
+            document.body.style.overflow = 'hidden';
+            caixa.querySelector('.lightbox-fechar').focus();
+        });
+    });
+
+    caixa.querySelector('.lightbox-fechar').addEventListener('click', fechar);
+    caixa.querySelector('.lightbox-anterior').addEventListener('click', () => mostrar(atual - 1));
+    caixa.querySelector('.lightbox-proxima').addEventListener('click', () => mostrar(atual + 1));
+    caixa.addEventListener('click', e => { if (e.target === caixa) fechar(); });
+    document.addEventListener('keydown', e => {
+        if (!caixa.classList.contains('aberto')) return;
+        if (e.key === 'Escape') fechar();
+        if (e.key === 'ArrowLeft') mostrar(atual - 1);
+        if (e.key === 'ArrowRight') mostrar(atual + 1);
+    });
+}

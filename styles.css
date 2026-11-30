@@ -2109,8 +2109,209 @@ section[id] {
     font-weight: 500;
 }
 
+.projects-grid-atuais {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+/* Projeto em destaque: ocupa a linha inteira, imagem ao lado do texto */
+.project-card-destaque {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+}
+
+.project-card-destaque .project-card-image {
+    height: 100%;
+    min-height: 300px;
+}
+
+.project-card-destaque .project-card-body {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.project-card-destaque .project-card-body h3 {
+    font-size: 1.45rem;
+}
+
+.project-status {
+    display: inline-block;
+    margin-bottom: 0.6rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--primary-dark);
+}
+
+.project-status::before {
+    content: "";
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    margin-right: 0.45rem;
+    border-radius: 50%;
+    background: var(--primary);
+    vertical-align: 1px;
+}
+
+.project-status-dev {
+    color: #a16207;
+}
+
+.project-status-dev::before {
+    background: #eab308;
+}
+
+/* Miniaturas de cada projeto */
+.project-galeria {
+    display: flex;
+    gap: 0.5rem;
+    margin-top: 1.1rem;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+}
+
+.project-galeria button {
+    flex: 0 0 auto;
+    width: 72px;
+    height: 48px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    cursor: zoom-in;
+    background: var(--light);
+    transition: var(--transition);
+}
+
+.project-galeria button:hover,
+.project-galeria button:focus-visible {
+    border-color: var(--primary);
+    transform: translateY(-2px);
+    outline: none;
+}
+
+.project-galeria img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Visualizador de imagem ampliada */
+.lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 3000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.8rem;
+    padding: 1rem;
+    background: rgba(5, 10, 8, 0.92);
+}
+
+.lightbox.aberto {
+    display: flex;
+}
+
+.lightbox img {
+    max-width: min(1400px, 100%);
+    max-height: calc(100vh - 7rem);
+    border-radius: var(--radius-sm);
+    box-shadow: var(--shadow-lg);
+}
+
+.lightbox p {
+    color: #e5e7eb;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.lightbox button {
+    position: absolute;
+    border: none;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.lightbox button:hover {
+    background: var(--primary);
+}
+
+.lightbox-fechar { top: 1rem; right: 1rem; }
+.lightbox-anterior { left: 1rem; top: 50%; transform: translateY(-50%); }
+.lightbox-proxima { right: 1rem; top: 50%; transform: translateY(-50%); }
+
+/* Projetos antigos recolhidos */
+.outros-projetos {
+    max-width: 1000px;
+    margin: 3rem auto 0;
+}
+
+.outros-projetos summary {
+    cursor: pointer;
+    list-style: none;
+    text-align: center;
+    padding: 0.9rem 1.5rem;
+    border: 2px solid var(--primary);
+    border-radius: var(--radius-lg);
+    color: var(--primary-dark);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.outros-projetos summary::-webkit-details-marker {
+    display: none;
+}
+
+.outros-projetos summary::after {
+    content: " ▾";
+}
+
+.outros-projetos[open] summary::after {
+    content: " ▴";
+}
+
+.outros-projetos summary span {
+    font-weight: 400;
+    color: var(--text-muted);
+}
+
+.outros-projetos summary:hover {
+    background: var(--primary-light);
+}
+
+.outros-projetos[open] summary {
+    margin-bottom: 2rem;
+}
+
 
 @media screen and (max-width: 768px) {
+    .project-card-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card-destaque .project-card-image {
+        min-height: 200px;
+        height: 200px;
+    }
+
+    .outros-projetos summary span {
+        display: block;
+        font-size: 0.85rem;
+    }
+
     .hero-text h1 {
         font-size: 2.4rem;
     }
