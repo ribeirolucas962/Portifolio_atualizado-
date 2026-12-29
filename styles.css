@@ -2407,6 +2407,11 @@ section[id] {
     margin-bottom: 0.6rem;
 }
 
+.skill-onde {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
 .skill-bar {
     height: 8px;
     background: #eee;

@@ -161,8 +161,8 @@ let certificatesData = {
         },
         // SE QUISER CRIAR OUTRAS CATEGORIAS É POSSÍVEL
         "outra_categoria": {
-            "title": "Outra Categoria",
-            "description": "Categora de exemplo para novos certificados",
+            "title": "Formação Complementar",
+            "description": "Computação em nuvem, inteligência artificial, algoritmos e outros cursos",
             // SE A CATEGORIA TIVER ICONE NO FONTAWESOME É POSSÍVEL USAR O FONTAWESOME COMO ABAIXO
             "icon": "fas fa-certificate",
             // SE A CATEGORIA NÃO TIVER ICONE NO FONTAWESOME É POSSÍVEL USAR UMA IMAGEM DA RAIZ DO PROJEO, OLHE COMO EXEMPLO A CATEGORIA PYTHON
