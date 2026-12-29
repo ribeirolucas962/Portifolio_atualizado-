@@ -16,24 +16,19 @@ let certificatesData = {
             "iconUrl": "imagens/icons8-python-48.png",
             "certificates": [
                 {
-                    "courseName": "Python para Análise de Dados",
-                    "institution": "Data Science Academy",
+                    "courseName": "Análise de Dados com Python",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Python/Análise de Dados com Python.pdf"
                 },
                 {
-                    "courseName": "Limpeza e Organização de Dados com Python.pd",
-                    "institution": "DNC",
+                    "courseName": "Limpeza e Organização de Dados com Python",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Python/Limpeza e Organização de Dados com Python.pdf"
                 },
                 {
-                    "courseName": "Projeto de Criação de modelo de previsao de faturamento.pdf",
-                    "institution": "DNC",
+                    "courseName": "Projeto: modelo de previsão de faturamento (Solução Casting)",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Python/Projeto de Criação de modelo de previsao de faturamento.pdf"
-                },
-                {
-                    "courseName": "Projeto",
-                    "institution": "DNC",
-                    "filePath": "certificados/Python/Projeto.pdf"
                 }
             ]
             
@@ -46,14 +41,14 @@ let certificatesData = {
             "iconUrl": "imagens/servidor-sql.png",
             "certificates": [
                 {
-                    "courseName": "Banco de dados mysql",
-                    "institution": "DNC",
-                    "filePath": "certificados/SQL/banco de dados mysql.pdf"    
+                    "courseName": "Fundamentos em MySQL",
+                    "institution": "ProWay",
+                    "filePath": "certificados/SQL/banco de dados mysql.pdf"
                 },
                 {
                     "courseName": "SQL para Análise de Dados",
-                    "institution": "DNC",
-                    "filePath": "certificados/SQL/SQL para Análise de  Dados.pdf"  
+                    "institution": "Escola DNC",
+                    "filePath": "certificados/SQL/SQL para Análise de  Dados.pdf"
                 }
             ]
         },
@@ -64,41 +59,35 @@ let certificatesData = {
             "iconUrl": "imagens/icons8-poder-bi-2021-48.png",
             "certificates": [
                 {
-                    "courseName": "Controle de recalamaçoes",
-                    "institution": "DNC",
-                    "filePath": "certificados/Power Bi/controle de recalamaçoes.pdf"
-                },
-                {
-                    "courseName": "Excel basico",
-                    "institution": "Proway",
+                    "courseName": "Excel Básico",
+                    "institution": "ProWay",
                     "filePath": "certificados/Power Bi/excel basico.pdf"
                 },
                 {
-                    "courseName": "Excel intermediario",
-                    "institution": "Proway",
+                    "courseName": "Excel Intermediário",
+                    "institution": "ProWay",
                     "filePath": "certificados/Power Bi/excel intermediario.pdf"
                 },
                 {
                     "courseName": "Inteligência de Mercado",
-                    "institution": "DNC",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Power Bi/Inteligência de Mercado.pdf"
                 },
                 {
-                    "courseName": "Projeto de reclamcao",
-                    "institution": "DNC",
+                    "courseName": "Projeto: dashboard para controle de reclamações (CSI Filtros e Nãotecidos)",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Power Bi/Projeto de reclamcao.pdf"
                 },
                 {
-                    "courseName": "Teste de excel",
-                    "institution": "NIN",
+                    "courseName": "Teste de Excel",
+                    "institution": "NerdIn",
                     "filePath": "certificados/Power Bi/teste de excel.pdf"
                 },
                 {
-                    "courseName": "Análise de Dados com  Excel e Power BI",
-                    "institution": "DNC",
+                    "courseName": "Análise de Dados com Excel e Power BI",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Power Bi/Análise de Dados com  Excel e Power BI.pdf"
                 }
-
             ]
         },
         "data_science": {
@@ -109,53 +98,48 @@ let certificatesData = {
             "certificates": [
                 {
                     "courseName": "Análise de Dados",
-                    "institution": "DNC",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Análise de Dados.pdf"
                 },
                 {
-                    "courseName": "CBS dance Factory",
-                    "institution": "DNC",
+                    "courseName": "Projeto: machine learning para previsão de lucros (CBS Dance Factory)",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/CBS dance Factory.pdf"
                 },
                 {
-                    "courseName": "Formação de dados",
-                    "institution": "DNC",
+                    "courseName": "Formação Completa em Estatística",
+                    "institution": "Comunidade EstaTIdados",
                     "filePath": "certificados/Data science/Certificado de Conclusão do Curso Formação Completa em Estatística.pdf"
                 },
                 {
                     "courseName": "Ciência de Dados",
-                    "institution": "Data Science Academy",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Ciência de Dados.pdf"
                 },
                 {
-                    "courseName": "Classifcação em Machine Learning",
-                    "institution": "DNC",
+                    "courseName": "Classificação em Machine Learning",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Classifcação em Machine Learning.pdf"
                 },
                 {
-                    "courseName": "Clusterização em  Machine Learning",
-                    "institution": "DNC",
+                    "courseName": "Clusterização em Machine Learning",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Clusterização em  Machine Learning.pdf"
                 },
                 {
                     "courseName": "Data Science Full Stack",
-                    "institution": "DNC",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Data Science Full Stack.pdf"
                 },
                 {
                     "courseName": "Formação Complementar em Ciências de Dados",
-                    "institution": "ESTATIDADOS",
+                    "institution": "Comunidade EstaTIdados",
                     "filePath": "certificados/Data science/Formação Complementar em DS estatidados.pdf"
                 },
                 {
-                    "courseName": "Introdução a Modelo de  Regressão Linear",
-                    "institution": "DNC",
+                    "courseName": "Introdução a Modelo de Regressão Linear",
+                    "institution": "Escola DNC",
                     "filePath": "certificados/Data science/Introdução a Modelo de  Regressão Linear.pdf"
-                },
-                {
-                    "courseName": "Certificado de Conclusão do Curso Formação Completa em Estatística",
-                    "institution": "ESTATIDADOS",
-                    "filePath": "certificados/Data science/Certificado de Conclusão do Curso Formação Completa em Estatística.pdf"
                 }
             ]
         },
@@ -168,59 +152,59 @@ let certificatesData = {
             // SE A CATEGORIA NÃO TIVER ICONE NO FONTAWESOME É POSSÍVEL USAR UMA IMAGEM DA RAIZ DO PROJEO, OLHE COMO EXEMPLO A CATEGORIA PYTHON
             "iconUrl": null,
             "certificates": [
-                // AQUI VAI UMA LISTA DE CERTIFICADOS
-                { 
-                    "courseName": "Ada tec fundamentos da matematica",
-                    "institution": "Ada",
+                {
+                    "courseName": "Fundamentos Matemáticos",
+                    "institution": "Ada Tech",
                     "filePath": "certificados/Outras categorias/ada tec fundamentos da matematica.pdf"
                 },
                 {
-                    "courseName": "Certificado - Trilha Digital _ Coders 24 _ Data Science (1)",
-                    "institution": "Ada",
+                    "courseName": "Trilha Digital Coders 24: Data Science",
+                    "institution": "Ada Tech",
                     "filePath": "certificados/Outras categorias/Certificado - Trilha Digital _ Coders 24 _ Data Science (1).pdf"
                 },
                 {
-                    "courseName": "certificado ada tec.",
-                    "institution": "Ada",
+                    "courseName": "História da Ciência da Computação",
+                    "institution": "Ada Tech",
                     "filePath": "certificados/Outras categorias/certificado ada tec.pdf"
-                },                {
-                    "courseName": "certificado de IA da proway",
-                    "institution": "Proway",
+                },
+                {
+                    "courseName": "Trilha fluêncIA: Inteligência Artificial",
+                    "institution": "Microsoft, IYF e ProWay",
                     "filePath": "certificados/Outras categorias/certificado de IA da proway.pdf"
                 },
                 {
-                    "courseName": "Certificado ILP",
-                    "institution": "Proway",
+                    "courseName": "Introdução à Lógica de Programação",
+                    "institution": "ProWay",
                     "filePath": "certificados/Outras categorias/Certificado ILP.pdf"
                 },
                 {
-                    "courseName": "Certificado LA1",
-                    "institution": "Proway",
+                    "courseName": "Lógica de Programação e Algoritmos I",
+                    "institution": "ProWay",
                     "filePath": "certificados/Outras categorias/Certificado LA1.pdf"
                 },
                 {
-                    "courseName": "Certificado LA2",
-                    "institution": "Proway",
+                    "courseName": "Lógica de Programação e Algoritmos II",
+                    "institution": "ProWay",
                     "filePath": "certificados/Outras categorias/Certificado LA2.pdf"
                 },
                 {
-                    "courseName": "entendimento do mercado",
-                    "institution": "Ada",
+                    "courseName": "Entendimento de Mercado",
+                    "institution": "Ada Tech",
                     "filePath": "certificados/Outras categorias/entendimento do mercado.pdf"
                 },
                 {
-                    "courseName": "Algoritimo",
-                    "institution": "Curso em video",
+                    "courseName": "Algoritmo (40 horas)",
+                    "institution": "Curso em Vídeo",
                     "filePath": "certificados/Outras categorias/LUCAS-RIBEIRO-NEPOMUCENO-DE-ALMEIDA-Algoritmo-40-Horas-Certificado-Curso-em-Video.pdf"
                 },
                 {
-                    "courseName": "CHATGPT",
+                    "courseName": "ChatGPT4 MasterClass",
                     "institution": "Udemy",
                     "filePath": "certificados/Outras categorias/UC-03b79d3b-67ad-44d1-812f-ec29ac884638 CHATTGPT4.pdf"
                 },
                 {
-                    "courseName": "AWS_Academy_Graduate",
-                    "institution": "AWS",
+                    "courseName": "AWS Academy Cloud Foundations",
+                    "institution": "AWS Academy",
                     "filePath": "certificados/Outras categorias/AWS_Academy_Graduate___AWS_Academy_Cloud_Foundations_Badge20250515-27-coe5gz.pdf"
                 }
             ]
@@ -388,33 +372,10 @@ function initNavbar() {
     });
 }
 
-// Skill bars animation
-function initSkillBars() {
-    const skillsSection = document.querySelector('.skills-section');
-    if (!skillsSection) return;
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Aguarda a seção ficar visível antes de animar
-                setTimeout(() => {
-                    document.querySelectorAll('.skill-fill').forEach((fill, i) => {
-                        setTimeout(() => fill.classList.add('animated'), i * 70);
-                    });
-                }, 250);
-                observer.unobserve(entry.target);
-            }
-        });
-    }, { threshold: 0.3 });
-
-    observer.observe(skillsSection);
-}
-
 document.addEventListener('DOMContentLoaded', () => {
     initTypingAnimation();
     initScrollProgress();
     initNavbar();
-    initSkillBars();
     initHeroNetwork();
     initHeroCounters();
     initTimelineToggle();
@@ -426,6 +387,7 @@ const certificatesCloseBtn = certificatesModal.querySelector('.close-modal');
 
 // Load certificates data
 function loadCertificatesData() {
+    displayCertificadosDestaque();
     displayCertificateCards();
 }
 
@@ -433,6 +395,26 @@ function showCertificatesList(category) {
     displayCertificates(category);
     certificatesModal.classList.add('active');
     document.body.style.overflow = 'hidden';
+}
+
+// Certificados em destaque (os demais ficam recolhidos por categoria)
+const certificadosDestaque = [
+    { nome: "Data Science Full Stack", origem: "Escola DNC", arquivo: "certificados/Data science/Data Science Full Stack.pdf" },
+    { nome: "Modelo de previsão de faturamento", origem: "Projeto com a Solução Casting · Escola DNC · 210h", arquivo: "certificados/Python/Projeto de Criação de modelo de previsao de faturamento.pdf" },
+    { nome: "Dashboard para controle de reclamações", origem: "Projeto com a CSI Filtros e Nãotecidos · Escola DNC", arquivo: "certificados/Power Bi/Projeto de reclamcao.pdf" },
+    { nome: "AWS Academy Cloud Foundations", origem: "AWS Academy · 20h", arquivo: "certificados/Outras categorias/AWS_Academy_Graduate___AWS_Academy_Cloud_Foundations_Badge20250515-27-coe5gz.pdf" },
+    { nome: "Trilha fluêncIA: Inteligência Artificial", origem: "Microsoft, IYF e ProWay", arquivo: "certificados/Outras categorias/certificado de IA da proway.pdf" }
+];
+
+function displayCertificadosDestaque() {
+    document.getElementById('certificados-destaque').innerHTML = certificadosDestaque.map(c => `
+        <div class="certificado-destaque">
+            <div class="certificate-info">
+                <h3>${c.nome}</h3>
+                <p>${c.origem}</p>
+            </div>
+            <button class="certificate-link" onclick="viewCertificate('${c.arquivo}')">Ver certificado</button>
+        </div>`).join('');
 }
 
 function displayCertificateCards() {

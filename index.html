@@ -62,6 +62,7 @@
                 <p class="hero-slogan reveal" style="--delay:360ms">Do dado bruto à <strong>inteligência de negócio</strong>.</p>
                 <div class="hero-cta reveal" style="--delay:440ms">
                     <a href="#portfolio" class="btn-primary">Ver Projetos</a>
+                    <a href="./Curriculo-Lucas-Ribeiro.pdf" class="btn-secondary" download>Baixar Currículo</a>
                     <a href="#contact" class="btn-secondary">Entrar em Contato</a>
                 </div>
                 <div class="hero-stats reveal" style="--delay:570ms">
@@ -70,7 +71,7 @@
                         <span class="hero-stat-label">Sistemas em produção</span>
                     </div>
                     <div class="hero-stat">
-                        <span class="hero-stat-num" data-count="33">0</span>
+                        <span class="hero-stat-num" data-count="31">0</span>
                         <span class="hero-stat-label">Certificados</span>
                     </div>
                     <div class="hero-stat">
@@ -235,35 +236,35 @@
                 <div class="skill-card-icon"><i class="fab fa-python" style="color:#3776AB"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">Python</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                    <small class="skill-onde">Usado na API do Altensa e em projetos de dados</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fas fa-database" style="color:#E48E00"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">SQL</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                    <small class="skill-onde">Usado na NovaGPS e no Altensa</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fas fa-chart-bar" style="color:#F2C811"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">Power BI</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                    <small class="skill-onde">Usado em projetos da Escola DNC</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><img src="./imagens/R_logo.svg" alt="R" style="width:1.8rem;height:1.8rem"></div>
                 <div class="skill-card-info">
                     <span class="skill-name">R</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 70%"></div></div>
+                    <small class="skill-onde">Usado em cursos de estatística</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fas fa-file-excel" style="color:#217346"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">Excel</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                    <small class="skill-onde">Usado em projetos de dados</small>
                 </div>
             </div>
         </div>
@@ -274,28 +275,28 @@
                 <div class="skill-card-icon"><i class="fab fa-php" style="color:#777BB4"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">PHP</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 70%"></div></div>
+                    <small class="skill-onde">Usado na NovaGPS</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fab fa-html5" style="color:#E34F26"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">HTML5</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 85%"></div></div>
+                    <small class="skill-onde">Usado na NovaGPS</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fab fa-css3-alt" style="color:#1572B6"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">CSS3</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 80%"></div></div>
+                    <small class="skill-onde">Usado na NovaGPS</small>
                 </div>
             </div>
             <div class="skill-card">
                 <div class="skill-card-icon"><i class="fab fa-js" style="color:#F7DF1E"></i></div>
                 <div class="skill-card-info">
                     <span class="skill-name">JavaScript</span>
-                    <div class="skill-bar"><div class="skill-fill" style="--level: 70%"></div></div>
+                    <small class="skill-onde">Usado na NovaGPS</small>
                 </div>
             </div>
             <div class="skill-card">
@@ -333,9 +334,11 @@
     <section id="certificates" class="certificates">
         <div class="container">
             <h2 class="section-title">Certificados</h2>
-            <div class="certificates-grid" id="certificates-grid">
-                <!-- Certificates will be loaded dynamically from certificates.json -->
-            </div>
+            <div class="certificados-destaque" id="certificados-destaque"></div>
+            <details class="outros-projetos">
+                <summary>Todos os certificados <span>(31, por categoria)</span></summary>
+                <div class="certificates-grid" id="certificates-grid"></div>
+            </details>
         </div>
     </section>
 
